@@ -6,12 +6,12 @@
       "page": "https://alsndrrst.itch.io/bumms",
       "standard": {
         "published": {
-          "windows-x64-vst3": "v1.0.0-rc.2",
-          "windows-x64-clap": "v1.0.0-rc.2",
-          "macos-universal-vst3": "v1.0.0-rc.2",
-          "macos-universal-clap": "v1.0.0-rc.2",
-          "linux-x86_64-vst3": "v1.0.0-rc.2",
-          "linux-x86_64-clap": "v1.0.0-rc.2"
+          "windows-x64-vst3": "v1.0.0",
+          "windows-x64-clap": "v1.0.0",
+          "macos-universal-vst3": "v1.0.0",
+          "macos-universal-clap": "v1.0.0",
+          "linux-x86_64-vst3": "v1.0.0",
+          "linux-x86_64-clap": "v1.0.0"
         }
       }
     }
