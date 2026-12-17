@@ -14,6 +14,23 @@
           "linux-x86_64-clap": "v1.0.0"
         }
       }
+    },
+    "DWAM": {
+      "id": 5398343,
+      "page": "https://alsndrrst.itch.io/dwam-drummer-without-a-mother",
+      "standard": {
+        "published": {
+          "windows-x64-vst3": "v1.0.0",
+          "windows-x64-clap": "v1.0.0",
+          "windows-x64-standalone": "v1.0.0",
+          "macos-universal-vst3": "v1.0.0",
+          "macos-universal-clap": "v1.0.0",
+          "macos-universal-standalone": "v1.0.0",
+          "linux-x86_64-vst3": "v1.0.0",
+          "linux-x86_64-clap": "v1.0.0",
+          "linux-x86_64-standalone": "v1.0.0"
+        }
+      }
     }
   }
 }
