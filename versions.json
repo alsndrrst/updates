@@ -37,22 +37,22 @@
       "page": "https://alsndrrst.itch.io/tr-kitty",
       "free": {
         "published": {
-          "windows-x64-standalone": "v1.2.2",
-          "macos-universal-standalone": "v1.2.2",
-          "linux-x86_64-standalone": "v1.2.2"
+          "windows-x64-standalone": "v2.0.0",
+          "macos-universal-standalone": "v2.0.0",
+          "linux-x86_64-standalone": "v2.0.0"
         }
       },
       "pro": {
         "published": {
-          "windows-x64-standalone": "v1.2.2",
-          "windows-x64-vst3": "v1.2.2",
-          "windows-x64-clap": "v1.2.2",
-          "macos-universal-standalone": "v1.2.2",
-          "macos-universal-vst3": "v1.2.2",
-          "macos-universal-clap": "v1.2.2",
-          "linux-x86_64-standalone": "v1.2.2",
-          "linux-x86_64-vst3": "v1.2.2",
-          "linux-x86_64-clap": "v1.2.2"
+          "windows-x64-standalone": "v2.0.0",
+          "windows-x64-vst3": "v2.0.0",
+          "windows-x64-clap": "v2.0.0",
+          "macos-universal-standalone": "v2.0.0",
+          "macos-universal-vst3": "v2.0.0",
+          "macos-universal-clap": "v2.0.0",
+          "linux-x86_64-standalone": "v2.0.0",
+          "linux-x86_64-vst3": "v2.0.0",
+          "linux-x86_64-clap": "v2.0.0"
         }
       }
     },
