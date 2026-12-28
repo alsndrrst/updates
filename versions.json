@@ -32,6 +32,20 @@
         }
       }
     },
+    "FILTERKASTEN": {
+      "id": 5439178,
+      "page": "https://alsndrrst.itch.io/filterkasten",
+      "standard": {
+        "published": {
+          "windows-x64-vst3": "v0.7.3",
+          "windows-x64-clap": "v0.7.3",
+          "macos-universal-vst3": "v0.7.3",
+          "macos-universal-clap": "v0.7.3",
+          "linux-x86_64-vst3": "v0.7.3",
+          "linux-x86_64-clap": "v0.7.3"
+        }
+      }
+    },
     "TR-Kitty": {
       "id": 5425909,
       "page": "https://alsndrrst.itch.io/tr-kitty",
